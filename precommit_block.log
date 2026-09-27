@@ -1,0 +1,29 @@
+=== Проверка стиля ===
+Fixing bad_style.py
+Fixing reports/lab1/lab1_report.md
+
+check yaml...........................................(no files to check)Skipped
+check json...........................................(no files to check)Skipped
+detect private key.......................................................Passed
+check for added large files..............................................Passed
+black....................................................................Failed
+- hook id: black
+- files were modified by this hook
+
+reformatted bad_style.py
+
+------------------------------------------------------------------------------------
+=== Проверка большого файла ===
+check for added large files..............................................Failed
+- hook id: check-added-large-files
+- exit code: 1
+
+big.bin (977 KB) exceeds 500 KB.
+
+---------------------------------------------------------------------------------------
+=== Проверка секрета ===
+detect private key.......................................................Failed
+- hook id: detect-private-key
+- exit code: 1
+
+Private key found: secret.pem
