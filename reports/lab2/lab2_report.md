@@ -5,9 +5,9 @@
 - Вариант: 02_Wine
 - Датасет: Wine (scikit-learn)
 - Дата проведения: 28.11.2026
-- Автор: [Указать ФИО]
-- Git branch: `feature/lab2-ml-pipeline`
-- Commit hash: [Заполнить после коммита]
+- Автор: Федосеева Анна
+- Git branch: `feature/lab2-pr`
+- Commit hash: 23bc5d9
 
 ## 2. Цель работы
 
@@ -294,12 +294,12 @@ Scaler обучен только на 142 тренировочных объек�
 
 Артефакты лабораторной работы:
 
-- `reports/Lab2/lab2_report.md` — отчёт;
-- `reports/Lab2/ml_metrics.csv` — метрики сравнения моделей;
-- `reports/Lab2/ml_model.joblib` — обычная модель;
-- `reports/Lab2/ml_model_streaming.joblib` — потоковая модель;
-- `reports/Lab2/ml_metrics_streaming.csv` — метрики потокового режима (если сохранены соответствующим тестом);
-- `reports/Lab2/config_negative_test.log` — лог проверки некорректных конфигураций;
+- `reports/lab2/lab2_report.md` — отчёт;
+- `reports/lab2/ml_metrics.csv` — метрики сравнения моделей;
+- `reports/lab2/ml_model.joblib` — обычная модель;
+- `reports/lab2/ml_model_streaming.joblib` — потоковая модель;
+- `reports/lab2/ml_metrics_streaming.csv` — метрики потокового режима (если сохранены соответствующим тестом);
+- `reports/lab2/config_negative_test.log` — лог проверки некорректных конфигураций;
 - MLflow experiment `Lab2_Wine` — зарегистрированные эксперименты;
 - `mlflow.db` — локальная база MLflow, не включается в Git.
 
