@@ -1,0 +1,28 @@
+variant: "02_Wine"
+
+data:
+  path: "data/raw/wine.csv"
+  target_column: "target"
+  test_size: 0.2
+  random_state: 42
+
+training:
+  chunk_size: 32
+  random_seed: 42
+  bootstrap_iterations: 1000
+
+model:
+  name: "sgd_classifier"
+  parameters:
+    loss: "hinge"
+    max_iter: 2000
+    tol: 0.001
+    random_state: 42
+
+preprocessing:
+  scaling: true
+  imputation: true
+
+mlflow:
+  experiment_name: "Lab2_Wine"
+  tracking_uri: "sqlite:///mlflow.db"

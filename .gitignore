@@ -8,9 +8,16 @@ venv/
 .idea/
 *.iml
 
-# Секреты
+# Secrets
 .env
 .env.*
 
 # Jupyter
 .ipynb_checkpoints/
+
+# MLflow
+mlflow.db
+mlruns/
+
+# Pytest
+.pytest_cache/
