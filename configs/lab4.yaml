@@ -1,0 +1,17 @@
+variant: "02_Wine"
+data:
+  path: "data/raw/wine.csv"
+  target_column: "target"
+  test_size: 0.2
+  validation_size: 0.2
+  random_state: 42
+validator:
+  confidence_threshold: 0.55
+  distance_percentile: 99.5
+  covariance_regularization: 0.001
+  chunk_size: 32
+  ood_shift: 3.0
+  outlier_scale: 8.0
+mlflow:
+  experiment_name: "Lab4_Wine_Validator"
+  tracking_uri: "sqlite:///mlflow.db"

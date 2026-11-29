@@ -1,0 +1,5 @@
+# Install in addition to requirements.txt and requirements-lab3.txt
+mlflow
+pydantic>=2
+PyYAML
+pytest
