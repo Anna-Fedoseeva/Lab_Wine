@@ -1,0 +1,23 @@
+variant: "02_Wine"
+data:
+  path: "data/raw/wine.csv"
+  target_column: "target"
+  test_size: 0.2
+  validation_size: 0.2
+  random_state: 42
+training:
+  batch_size: 32
+  chunk_size: 32
+  epochs: 100
+  random_seed: 42
+  patience: 12
+  min_delta: 0.0001
+  bootstrap_iterations: 1000
+model:
+  hidden_sizes: [64, 32]
+  dropout: 0.2
+  learning_rate: 0.001
+  weight_decay: 0.0001
+mlflow:
+  experiment_name: "Lab3_Wine"
+  tracking_uri: "sqlite:///mlflow.db"
