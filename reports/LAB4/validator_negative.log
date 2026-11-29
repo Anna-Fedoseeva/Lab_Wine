@@ -1,0 +1,6 @@
+Full/chunk parameter max difference: 1.90425453184e-12
+PASS chunk/full equality: True
+Clean false rejection (full): 0.4444
+Shift rejection (full): 1.0000
+Outlier rejection (full): 0.5833
+Parameters SHA256: fa1e9bea1d23fa85e16bb24a9d9b60ca9a06c34f8957e8f0612b8981f1a33252
