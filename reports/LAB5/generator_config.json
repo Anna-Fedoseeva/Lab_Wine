@@ -1,0 +1,32 @@
+{
+  "variant": "02_Wine",
+  "selected_mode": "similar",
+  "generator": {
+    "mode": "similar",
+    "n_samples": 1000,
+    "seed": 42,
+    "chunk_size": 128,
+    "mean_shift": 0.0,
+    "class_proportions": [
+      0.33,
+      0.34,
+      0.33
+    ],
+    "label_flip_rate": 0.0,
+    "output_path": "data\\synthetic\\wine_synthetic.csv",
+    "noise_scale": 0.03,
+    "psi_bins": 10
+  },
+  "selected_output_path": "data\\synthetic\\wine_synthetic.csv",
+  "selected_output_sha256": "e685c5fea7d5607cf217ec433f5e823986bf94641c092b7433ea9a288b790425",
+  "mode_outputs": {
+    "similar": {
+      "path": "data\\synthetic\\wine_similar.csv",
+      "sha256": "e685c5fea7d5607cf217ec433f5e823986bf94641c092b7433ea9a288b790425"
+    },
+    "random": {
+      "path": "data\\synthetic\\wine_random.csv",
+      "sha256": "b91ac7fa2d75a9373e1edd6a07138a05c66071487b7a07147122756a951cae68"
+    }
+  }
+}

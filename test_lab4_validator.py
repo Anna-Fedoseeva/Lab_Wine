@@ -13,9 +13,8 @@ def sample():
 def test_full_and_chunk_stats_close():
     X, y = sample()
     full = WineValidator().fit(X, y)
-    chunk = WineValidator().fit_chunks(
-        iter([(X[:17], y[:17]), (X[17:53], y[17:53]), (X[53:], y[53:])])
-    )
+    chunks = [(X[:17], y[:17]), (X[17:53], y[17:53]), (X[53:], y[53:])]
+    chunk = WineValidator().fit_chunks(lambda: iter(chunks))
     for cls in full.classes_:
         assert np.allclose(full.stats_[cls].mean, chunk.stats_[cls].mean, atol=1e-8)
         assert np.allclose(
@@ -34,3 +33,15 @@ def test_rejects_far_points():
     points = np.array([[15.0, 15.0, 15.0, 15.0]])
     result = v.score_samples(points, np.array([1]), np.array([[0.01, 0.99]]))
     assert result["rejected"][0]
+
+
+def test_chunk_fit_requires_reiterable_source():
+    X, y = sample()
+    validator = WineValidator()
+    one_shot = iter([(X, y)])
+    try:
+        validator.fit_chunks(one_shot)
+    except TypeError as exc:
+        assert "chunk factory" in str(exc)
+    else:
+        raise AssertionError("one-shot iterator must be rejected")
