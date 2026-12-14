@@ -1,0 +1,12 @@
+variant: "02_Wine"
+generator:
+  mode: "similar"
+  n_samples: 1000
+  seed: 42
+  chunk_size: 128
+  mean_shift: 0.0
+  class_proportions: [0.33, 0.34, 0.33]
+  label_flip_rate: 0.0
+  output_path: "data/synthetic/wine_synthetic.csv"
+  noise_scale: 0.03
+  psi_bins: 10
