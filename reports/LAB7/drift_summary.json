@@ -1,0 +1,32 @@
+{
+  "created_at": "2026-12-22T22:02:35.805587+00:00",
+  "reference_rows": 178,
+  "window_size": 100,
+  "window_step": 50,
+  "features": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "psi_threshold": 0.2,
+  "ks_pvalue_threshold": 0.05,
+  "feature_consensus_minimum": 6,
+  "clean_windows": 7,
+  "false_alerts_clean": 0,
+  "drift_detection": {
+    "window_id": 8,
+    "windows_after_drift_start": 1,
+    "delay_rows_from_drift_start": 0
+  },
+  "evidently_report": "evidently_drift_report.html"
+}
