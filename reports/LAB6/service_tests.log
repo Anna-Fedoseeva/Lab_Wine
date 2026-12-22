@@ -1,0 +1,18 @@
+GET /health: HTTP 200; expected 200; PASS
+POST /predict valid: HTTP 200; expected 200; PASS
+POST /predict missing field: HTTP 422; expected 422; PASS
+POST /predict wrong type: HTTP 422; expected 422; PASS
+POST /predict out of range: HTTP 422; expected 422; PASS
+GET /metrics: HTTP 200; expected 200; PASS
+GET /models: HTTP 200; expected 200; PASS
+POST /promote: HTTP 200; expected 200; PASS
+POST /rollback: HTTP 200; expected 200; PASS
+LOAD GET /health: 100/100 successful; lost=0; elapsed=0.1954s
+LOAD POST /predict: 100/100 successful; lost=0; elapsed=0.3931s
+LOAD GET /metrics: 100/100 successful; lost=0; elapsed=0.1842s
+LOAD GET /models: 100/100 successful; lost=0; elapsed=0.2018s
+LOAD POST /promote: 100/100 successful; lost=0; elapsed=0.4496s
+LOAD POST /rollback: 100/100 successful; lost=0; elapsed=0.4293s
+SWITCH/ROLLBACK CONCURRENT: predictions 500/500 successful; switch calls 50/50 successful; lost=0
+SUMMARY: {"timestamp": "2026-12-22T20:36:51.498605+00:00", "errors_total": 0, "concurrent_requests": 500, "concurrent_success": 500, "success_fraction": 1.0, "lost_requests": 0, "load": {"GET /health": {"requests": 100, "success": 100, "errors": 0, "lost": 0, "elapsed_sec": 0.1954}, "POST /predict": {"requests": 100, "success": 100, "errors": 0, "lost": 0, "elapsed_sec": 0.3931}, "GET /metrics": {"requests": 100, "success": 100, "errors": 0, "lost": 0, "elapsed_sec": 0.1842}, "GET /models": {"requests": 100, "success": 100, "errors": 0, "lost": 0, "elapsed_sec": 0.2018}, "POST /promote": {"requests": 100, "success": 100, "errors": 0, "lost": 0, "elapsed_sec": 0.4496}, "POST /rollback": {"requests": 100, "success": 100, "errors": 0, "lost": 0, "elapsed_sec": 0.4293}}}
+FINAL: PASS
