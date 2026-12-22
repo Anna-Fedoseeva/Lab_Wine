@@ -1,0 +1,1798 @@
+{
+  "active_version": "1.1.0",
+  "previous_version": "1.1.0",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "path": "reports\\LAB6\\models\\wine_v1.joblib",
+      "hash": "016cfaa5375c1a79c105a2958152edb62bedf87a89c69dc2d123d97238dd8876",
+      "metrics": {
+        "training_accuracy": 0.9775280898876404
+      },
+      "status": "пробная",
+      "description": "Модель из лабораторной 2"
+    },
+    {
+      "version": "1.1.0",
+      "path": "reports\\LAB6\\models\\wine_v2.joblib",
+      "hash": "a00070c8a875e4c08f8d83d1de41e8d74a73223198b32a860dafbfc279d136f4",
+      "metrics": {
+        "training_accuracy": 1.0
+      },
+      "status": "рабочая",
+      "description": "Новая модель-кандидат, обученная с random_state=17"
+    }
+  ],
+  "history": [
+    {
+      "timestamp": "2026-12-22T20:36:47.748873+00:00",
+      "action": "bootstrap",
+      "version": "1.0.0",
+      "reason": "Инициализация сервиса; версия 1.0.0 назначена рабочей."
+    },
+    {
+      "timestamp": "2026-12-22T20:36:47.772435+00:00",
+      "action": "promote",
+      "from": "1.0.0",
+      "version": "1.1.0",
+      "reason": "Нагрузочная проверка"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:47.776712+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.0.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.756468+00:00",
+      "action": "promote",
+      "from": "1.0.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.761453+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.766387+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.771270+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.776340+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.781044+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.785993+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.790528+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.795019+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.800103+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.806101+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.812684+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.819955+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.824640+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.829130+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.833882+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.838968+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.843610+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.848655+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.853371+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.858066+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.862640+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.866957+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.871319+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.875675+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.880231+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.884659+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.888703+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.893267+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.897493+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.901760+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.905942+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.910250+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.914528+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.918892+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.923119+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.927696+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.932068+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.936253+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.940570+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.945201+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.949353+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.953637+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.957970+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.962124+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.966299+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.970662+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.975156+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.979516+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.983834+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.987850+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.991893+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:48.996387+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.000835+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.005053+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.009157+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.013359+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.017719+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.022140+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.026512+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.030641+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.035112+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.039402+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.043878+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.048907+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.053731+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.057982+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.062168+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.066389+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.070843+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.074928+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.078988+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.083481+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.087866+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.092118+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.096061+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.100875+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.105159+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.109315+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.113438+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.117802+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.122287+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.126692+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.131091+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.135469+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.139880+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.144013+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.148382+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.153285+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.157526+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.161709+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.166208+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.170389+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.174777+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.179407+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.183956+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.188137+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.192223+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.196504+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.200983+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "100-request load drill"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.205353+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.209233+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.213248+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.217277+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.221269+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.225365+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.229530+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.233800+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.237869+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.241827+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.245904+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.249872+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.254001+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.258134+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.262811+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.267054+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.271115+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.275297+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.279790+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.283998+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.288051+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.292490+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.296483+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.300593+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.304784+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.309074+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.313043+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.317070+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.321195+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.325379+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.329572+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.333837+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.337945+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.342163+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.346314+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.350337+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.354823+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.359066+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.363217+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.367321+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.371972+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.376333+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.380520+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.384923+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.389351+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.393526+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.397637+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.402084+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.406329+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.410445+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.414824+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.419290+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.423367+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.427468+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.432014+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.436417+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.440910+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.445024+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.449181+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.454005+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.458379+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.462786+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.467195+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.471428+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.475605+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.479841+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.484256+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.488500+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.492510+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.496454+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.500908+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.505144+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.509597+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.514140+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.518910+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.523291+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.527343+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.532029+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.536981+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.541449+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.545997+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.550523+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.555095+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.559495+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.564091+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.568498+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.572944+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.577099+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.581450+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.586048+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.590861+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.595332+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.599976+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.604140+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.608372+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.612605+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.616998+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.621270+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.625535+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.630171+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.645466+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.721237+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.791976+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.857933+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.922042+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:49.983113+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.055323+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.113268+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.190165+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.248290+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.320159+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.380792+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.445545+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.505860+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.586678+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.641456+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.743127+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.807038+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.868020+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:50.932954+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.003038+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.056558+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.131243+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.191828+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.258287+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.321245+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.376356+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.395875+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.401067+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.405699+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.410211+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.414567+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.419167+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.423566+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.428010+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.432367+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.436928+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.441168+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.445484+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.449710+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.453997+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.458333+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.462751+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.468686+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.473354+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.477683+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.482035+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.486320+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.490769+00:00",
+      "action": "promote",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Переключение под конкурентной нагрузкой"
+    },
+    {
+      "timestamp": "2026-12-22T20:36:51.494948+00:00",
+      "action": "rollback",
+      "from": "1.1.0",
+      "version": "1.1.0",
+      "reason": "Возврат к предыдущей рабочей версии"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+variant: "02_Wine"
+service:
+  host: "127.0.0.1"
+  port: 8000
+monitoring:
+  interval_seconds: 2
+  samples: 15
+  metrics_path: "/metrics"
+validation:
+  requests_per_endpoint: 100
+  concurrent_predict_requests: 500
+  min_success_ratio: 0.999
