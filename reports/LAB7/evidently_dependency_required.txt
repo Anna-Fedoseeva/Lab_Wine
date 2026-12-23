@@ -1,0 +1,3 @@
+Evidently не установлен в среде выполнения. Выполните:
+python -m pip install -r requirements-lab7.txt
+Причина: No module named 'evidently'

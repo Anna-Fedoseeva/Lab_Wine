@@ -6,6 +6,7 @@ from pydantic import BaseModel, Field
 
 from src.lab6.registry import registry
 from src.lab6.schemas import HealthResponse, PredictResponse, WineFeatures
+from src.lab7.parallel import available_workers, predict_batch
 
 
 @asynccontextmanager
@@ -16,10 +17,15 @@ async def lifespan(app):
 
 app = FastAPI(
     title="Wine Model Service",
-    version="1.0.0",
-    description="ЛР6: API классификации Wine с безопасным переключением версий модели.",
+    version="1.1.0",
+    description="ЛР6–7: API классификации Wine, пакетный параллельный инференс и мониторинг дрейфа.",
     lifespan=lifespan,
 )
+
+
+class BatchPredictRequest(BaseModel):
+    items: list[WineFeatures] = Field(min_length=1, max_length=1000)
+    n_jobs: int | None = Field(default=None, ge=1)
 
 
 class PromoteRequest(BaseModel):
@@ -36,7 +42,7 @@ class SwitchResponse(BaseModel):
 @app.middleware("http")
 async def count_predictions(request, call_next):
     response = await call_next(request)
-    if request.url.path == "/predict":
+    if request.url.path in {"/predict", "/predict/batch"}:
         registry.record_request(failed=response.status_code >= 400)
     return response
 
@@ -62,6 +68,21 @@ def predict(payload: WineFeatures):
         model_hash=model_hash,
         status="success",
     )
+
+
+@app.post("/predict/batch")
+def predict_batch_endpoint(payload: BatchPredictRequest):
+    workers = available_workers(payload.n_jobs)
+    predictions = predict_batch(payload.items, n_jobs=workers)
+    _, version, model_hash = registry.snapshot()
+    return {
+        "predictions": predictions,
+        "count": len(predictions),
+        "n_jobs": workers,
+        "model_version": version,
+        "model_hash": model_hash,
+        "status": "success",
+    }
 
 
 @app.get("/metrics")
