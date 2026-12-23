@@ -77,3 +77,17 @@ Create a Pull Request on GitHub:
 - Title: `Lab 4: Wine Model Validator (Full and Chunk modes)`
 
 Review the PR diff before creating it. If Lab 3 has already been merged to `main`, use `main` as the base instead.
+
+
+## Важное исправление потоковой обработки
+
+В актуальной реализации `src.lab4.evaluate` chunk-режим читает CSV через `pandas.read_csv(..., chunksize=32)`, обучает `StandardScaler` через `partial_fit` и выполняет два прохода по данным. Весь обучающий массив признаков не создаётся. `fit_chunks` принимает фабрику чанков, а не одноразовый итератор и не собирает список всех чанков.
+
+После установки всех зависимостей обязательно повторно выполните:
+
+```bash
+python -m src.lab4.evaluate
+python -m pytest test_lab4_validator.py -q
+```
+
+Параметр `max_iter=2000` относится к `SGDClassifier` в ЛР2, а не к валидатору ЛР4. Проверка фактического `n_iter_` и параметров описана в `reports/LAB4/settings_audit.md`.
